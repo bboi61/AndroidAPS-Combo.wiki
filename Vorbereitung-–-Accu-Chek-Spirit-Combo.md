@@ -19,7 +19,7 @@ Verbinde die Pumpe mit der Accu-Chek 360° Konfigurationssoftware.
 * Datums- und Zeitformat: **24 Stunden**
 
 #### Insulinampullen
-* Stelle den Alarm bei „Amp. fast leer“ und Füllmenge nach deinen Wünschen ein
+* Stelle den Alarm bei **Amp. fast leer** und **Füllmenge** nach deinen Wünschen ein
 
 #### Benutzermenüs
 * stelle **Standard Profil** ein (nur eine Basalrate wird unterstützt)
