@@ -1,5 +1,7 @@
-**DIY-Closed Loop**
-ACCU-CHEK Spirit Combo – AndroidAPS
+## DIY-Closed Loop
+_**ACCU-CHEK Spirit Combo – AndroidAPS**_
+***
+
 
 Do it yourself heißt: selbstgemacht – VON DIR!
 Hier gibt es kein fertiges Produkt! 
